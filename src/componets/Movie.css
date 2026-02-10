@@ -1,0 +1,8 @@
+.movieList{
+    display:flex;
+    gap:20px;
+}
+.movieDiv img{
+    width:200px;
+    height:300px;
+}
